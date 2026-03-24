@@ -1,0 +1,92 @@
+{
+  "activeProfileId": "gmail",
+  "profiles": [
+    {
+      "id": "gmail",
+      "provider": "gmail",
+      "mailbox": {
+        "receive": "openclawemailchannel@gmail.com",
+        "send": "openclawemailchannel@gmail.com"
+      },
+      "smtp": {
+        "host": "smtp.gmail.com",
+        "port": 465,
+        "secure": true
+      },
+      "imap": {
+        "host": "imap.gmail.com",
+        "port": 993,
+        "tls": true,
+        "boxName": "INBOX",
+        "skipOld": true,
+        "maxAgeMinutes": 60,
+        "keepalive": {
+          "idleInterval": 10000
+        }
+      },
+      "loop": {
+        "headerName": "x-oc-email-channel-auto-reply",
+        "headerValue": "1",
+        "ignoreAutoSubmitted": true
+      }
+    },
+    {
+      "id": "qq",
+      "provider": "qq",
+      "mailbox": {
+        "receive": "openclawemailchannel@qq.com",
+        "send": "openclawemailchannel@qq.com"
+      },
+      "smtp": {
+        "host": "smtp.qq.com",
+        "port": 465,
+        "secure": true
+      },
+      "imap": {
+        "host": "imap.qq.com",
+        "port": 993,
+        "tls": true,
+        "boxName": "INBOX",
+        "skipOld": true,
+        "maxAgeMinutes": 60,
+        "keepalive": {
+          "idleInterval": 10000
+        }
+      },
+      "loop": {
+        "headerName": "x-oc-email-channel-auto-reply",
+        "headerValue": "1",
+        "ignoreAutoSubmitted": true
+      }
+    },
+    {
+      "id": "netease",
+      "provider": "netease",
+      "mailbox": {
+        "receive": "ocemailchannel@163.com",
+        "send": "ocemailchannel@163.com"
+      },
+      "smtp": {
+        "host": "smtp.163.com",
+        "port": 465,
+        "secure": true
+      },
+      "imap": {
+        "host": "imap.163.com",
+        "port": 993,
+        "tls": true,
+        "boxName": "INBOX",
+        "skipOld": true,
+        "maxAgeMinutes": 60,
+        "keepalive": {
+          "idleInterval": 10000
+        }
+      },
+      "loop": {
+        "headerName": "x-oc-email-channel-auto-reply",
+        "headerValue": "1",
+        "ignoreAutoSubmitted": true
+      }
+    }
+  ]
+}

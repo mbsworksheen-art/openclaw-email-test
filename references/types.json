@@ -1,0 +1,25 @@
+{
+  "description": "Webhook事件类型映射定义",
+  "types": {
+    "mail-incoming": {
+      "target": "isolated",
+      "action": "agentReply",
+      "template": "我收到一封邮件：\n发件人：{{from}}\n主题：{{subject}}\n内容：{{body}}\n\n请直接写出回复正文内容，不要询问是否发送，系统会自动发出。"
+    },
+    "alert": {
+      "target": "main",
+      "action": "systemEvent",
+      "template": "系统警报：{{message}}"
+    },
+    "task": {
+      "target": "isolated",
+      "action": "agentTurn",
+      "template": "{{message}}"
+    },
+    "mail-send": {
+      "target": "external",
+      "action": "sendMail",
+      "template": "{{body}}"
+    }
+  }
+}

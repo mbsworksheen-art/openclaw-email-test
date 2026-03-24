@@ -1,0 +1,22 @@
+{
+  "name": "oc-email-channel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "handler.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.0",
+    "mailparser": "^3.9.4",
+    "node-imap": "^0.9.6",
+    "nodemailer": "^6.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}
